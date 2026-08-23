@@ -1,0 +1,6 @@
+{
+  "name": "Emploi du Temps — Faculté MIT Saïda",
+  "description": "Générateur et optimiseur automatique d'emploi du temps pour la Faculté MIT (Informatique, Mathématiques, Télécommunications) de l'Université de Saïda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
